@@ -1,0 +1,6 @@
+.proximamente-box {
+  background: var(--gris-claro);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: var(--sombra);
+}
